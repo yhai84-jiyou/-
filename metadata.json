@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Mockup",
+  "description": "前端电商平台 PC/H5 响应式首页界面样例，包含搜索、侧边栏分类、过滤排序和商品卡片。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
